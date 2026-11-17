@@ -32,7 +32,7 @@ En Windows, copia `.env.example` como `.env` desde el explorador o PowerShell.
 ## Variables de entorno
 
 - `VITE_API_URL`: URL base de la API, por defecto `http://localhost:8000/api`.
-  En despliegue: `https://TU-BACKEND.vercel.app/api`.
+  En despliegue: `https://prueba-backend2.vercel.app/api`.
 
 ## Build y despliegue
 
@@ -42,10 +42,10 @@ npm run build
 
 Para Vercel selecciona el framework **Vite**, configura la raíz como
 `tiendita-client` si corresponde a un monorepo y define `VITE_API_URL` con
-`https://TU-BACKEND.vercel.app/api`. El archivo `vercel.json` reescribe las
+`https://prueba-backend2.vercel.app/api`. El archivo `vercel.json` reescribe las
 rutas del cliente a `index.html` para que funcione React Router.
 
 URLs:
 
-- Frontend: `https://TU-CLIENTE.vercel.app`
-- Backend: `https://TU-BACKEND.vercel.app/api`
+- Frontend: `https://tiendita-client.vercel.app`
+- Backend: `https://prueba-backend2.vercel.app/api`
