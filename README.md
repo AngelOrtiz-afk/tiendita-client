@@ -77,7 +77,9 @@ un fallo de la API usando respuestas controladas.
 ## Variables de entorno
 
 - `VITE_API_URL`: URL base de la API, por defecto `http://localhost:8000/api`.
-  En despliegue: `https://prueba-backend2.vercel.app/api`.
+  En producción, `.env.production` apunta a
+  `https://prueba-backend2.vercel.app/api`; la variable configurada en Vercel
+  puede sobrescribir ese valor.
 
 ## Build y despliegue
 
@@ -89,9 +91,10 @@ Si el entorno de Windows bloquea la carga de la configuración mediante esbuild,
 compila con `npm run build -- --configLoader native`.
 
 Para Vercel selecciona el framework **Vite**, configura la raíz como
-`tiendita-client` si corresponde a un monorepo y define `VITE_API_URL` con
-`https://prueba-backend2.vercel.app/api`. El archivo `vercel.json` reescribe las
-rutas del cliente a `index.html` para que funcione React Router.
+`tiendita-client` si corresponde a un monorepo y, si defines
+`VITE_API_URL`, usa `https://prueba-backend2.vercel.app/api`. El archivo
+`.env.production` provee esa URL de forma predeterminada; `vercel.json` reescribe
+las rutas del cliente a `index.html` para que funcione React Router.
 
 URLs:
 
