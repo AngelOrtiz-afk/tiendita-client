@@ -12,6 +12,16 @@ Se utilizó IA generativa como apoyo para implementar, depurar, probar y
 documentar esta entrega. El README del backend contiene el diagrama y los
 límites de datos entre React, Django, Supabase y Gemini.
 
+## Usuarios y permisos
+
+El cliente está dirigido al personal que gestiona productos y ventas y consulta
+el resumen del negocio. Sin sesión, React redirige al inicio de sesión. Con
+sesión, React habilita las mismas pantallas para todos los usuarios. La API Django
+valida el JWT y concede el mismo acceso a los recursos del negocio a cualquier
+usuario autenticado. La aplicación carece de roles de vendedor y administrador
+y de permisos por registro. Django Admin es un panel separado, sujeto a los
+permisos estándar de Django.
+
 ## Cómo usa la API
 
 El usuario inicia sesión con `POST /api/token/`. El cliente conserva los tokens
